@@ -1,0 +1,15 @@
+# Blender
+*.blend[0-9]
+*.blend@
+/tmp/
+
+# Substance / Photoshop temporaires
+*.tmp
+~*
+
+# Caches de rendu
+/_Cache/
+
+# OS
+.DS_Store
+Thumbs.db
